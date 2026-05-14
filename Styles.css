@@ -1,0 +1,214 @@
+/* CSS Variables */
+:root {
+    --primary-color: #1e3a8a;
+    --secondary-color: #2563eb;
+    --text-color: #333;
+    --bg-color: #f4f4f4;
+    --white: #ffffff;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mobile First Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Navigation */
+nav {
+    background-color: var(--primary-color);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+}
+
+.logo {
+    display: none;
+}
+
+/* Main */
+main {
+    padding-top: 70px;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+    color: var(--white);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.title {
+    margin: 15px 0;
+    font-size: 1.3rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: var(--white);
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #ddd;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+/* Experience */
+.job {
+    margin-bottom: 30px;
+}
+
+.job ul {
+    margin-left: 20px;
+}
+
+/* Skills */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.skills-list li {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        width: 220px;
+        height: 100vh;
+        left: 0;
+        top: 0;
+        align-items: flex-start;
+        padding-top: 40px;
+    }
+
+    .logo {
+        display: block;
+        color: white;
+        margin-bottom: 30px;
+    }
+
+    main {
+        margin-left: 220px;
+        padding-top: 0;
+    }
+
+    form {
+        max-width: 600px;
+    }
+}

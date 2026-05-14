@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Portfolio</title>
+
+    <style>
+
+        /* CSS Variables */
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #2563eb;
+            --text-color: #333;
+            --bg-color: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Mobile First Design */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--primary-color);
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            padding: 8px 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--secondary-color);
+            border-radius: 5px;
+        }
+
+        .logo {
+            display: none;
+        }
+
+        /* Main */
+        main {
+            padding-top: 70px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(to right, #1e3a8a, #2563eb);
+            color: var(--white);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .title {
+            margin: 15px 0;
+            font-size: 1.3rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: var(--white);
+            color: var(--primary-color);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #ddd;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        /* Experience */
+        .job {
+            margin-bottom: 30px;
+        }
+
+        .job ul {
+            margin-left: 20px;
+        }
+
+        /* Skills */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .skills-list li {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        /* Form Styling */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input,
+        textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: var(--secondary-color);
+            outline: none;
+        }
+
+        button {
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 12px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        /* Desktop Layout */
+        @media (min-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                width: 220px;
+                height: 100vh;
+                left: 0;
+                top: 0;
+                align-items: flex-start;
+                padding-top: 40px;
+            }
+
+            .logo {
+                display: block;
+                color: white;
+                margin-bottom: 30px;
+            }
+
+            main {
+                margin-left: 220px;
+                padding-top: 0;
+            }
+
+            form {
+                max-width: 600px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav>
+        <h2 class="logo">Portfolio</h2>
+
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <header id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Rain Aguilando</h1>
+
+                <p class="title">
+                    Web Developer & IT Student
+                </p>
+
+                <a href="#contact" class="btn">
+                    Contact Me
+                </a>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am an aspiring web developer and Information Technology student
+                with a strong passion for building responsive and user-friendly
+                websites. I enjoy learning new technologies and improving my
+                programming skills through hands-on projects and collaboration.
+            </p>
+
+            <br>
+
+            <p>
+                My goal is to become a professional software developer who creates
+                innovative digital solutions that improve user experiences and
+                solve real-world problems.
+            </p>
+
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+
+            <h2>Work Experience</h2>
+
+            <div class="job">
+
+                <h3>Frontend Developer Intern</h3>
+
+                <p>
+                    <strong>ABC Tech Solutions</strong>
+                    | June 2024 - August 2024
+                </p>
+
+                <ul>
+                    <li>Developed responsive website layouts using HTML and CSS.</li>
+                    <li>Collaborated with developers to improve website performance.</li>
+                    <li>Tested webpages for mobile responsiveness and accessibility.</li>
+                </ul>
+
+            </div>
+
+            <div class="job">
+
+                <h3>IT Support Assistant</h3>
+
+                <p>
+                    <strong>XYZ Computer Services</strong>
+                    | January 2023 - May 2024
+                </p>
+
+                <ul>
+                    <li>Provided technical support for hardware and software issues.</li>
+                    <li>Installed and configured computer systems for clients.</li>
+                    <li>Maintained records of troubleshooting and repairs.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+
+            <h2>Education</h2>
+
+            <p>
+                <strong>
+                    Bachelor of Science in Information Technology
+                </strong>
+            </p>
+
+            <p>University of Eastern Philippines</p>
+
+            <p>Expected Graduation Year: 2026</p>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+
+            <h2>Technical Skills</h2>
+
+            <ul class="skills-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>Git & GitHub</li>
+            </ul>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <label for="name">Name</label>
+                <input type="text" id="name" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required />
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" required />
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" required />
+
+                <label for="message">Message</label>
+
+                <textarea id="message" rows="5" required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                &copy; 2026 Rain Aguilando.
+                All Rights Reserved.
+            </p>
+
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
